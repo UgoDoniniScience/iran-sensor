@@ -166,7 +166,7 @@ svg#circuit{width:100%;height:auto;display:block;cursor:crosshair;}
   <div class="hdr-right">
     <span class="clock" id="clk"></span>
     <div class="live-dot"></div>
-    <span class="live-txt" id="live-txt">LIVE · DAY 275 · TIME 15:02</span>
+    <span class="live-txt" id="live-txt">LIVE · DAY 275 · TIME 22:27</span>
   </div>
 </div>
 <div class="ticker-grid">
@@ -495,7 +495,7 @@ let activeComp=null;
 function selectComp(id){const d=COMPS[id];if(!d)return;document.getElementById('tp-title').textContent=d.title;document.getElementById('tp-body').textContent=d.comp;document.getElementById('tp-actor').textContent='▸ '+d.actor;document.getElementById('tp-status').textContent=d.status;document.getElementById('tooltip').classList.add('vis');document.querySelectorAll('.comp-item').forEach(el=>el.classList.remove('selected'));const li=document.getElementById('li-'+id);if(li)li.classList.add('selected');activeComp=id;}
 function closeTooltip(){document.getElementById('tooltip').classList.remove('vis');document.querySelectorAll('.comp-item').forEach(el=>el.classList.remove('selected'));activeComp=null;}
 
-const history = [62.5, 62.5, 62.5, 64.5, 62.5, 58.5, 67.5, 72.5, 67.5, 68.5, 67.5, 72.5, 72.5, 67.5, 62.5, 62.5, 72.5, 72.5, 72.5, 67.5, 62.5, 72.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 68.5, 72.5, 72.5, 72.5, 72.5, 72.5, 67.5, 62.5, 72.5, 67.5, 72.5, 72.5, 72.5, 67.5, 67.5, 67.5, 67.5, 72.5];
+const history = [62.5, 62.5, 64.5, 62.5, 58.5, 67.5, 72.5, 67.5, 68.5, 67.5, 72.5, 72.5, 67.5, 62.5, 62.5, 72.5, 72.5, 72.5, 67.5, 62.5, 72.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 68.5, 72.5, 72.5, 72.5, 72.5, 72.5, 67.5, 62.5, 72.5, 67.5, 72.5, 72.5, 72.5, 67.5, 67.5, 67.5, 67.5, 72.5, 72.5];
 let currentTemp = 72.5;
 
 function tempColor(t){if(t<50)return'#00ff88';if(t<70)return'#88cc00';if(t<85)return'#ffaa00';if(t<100)return'#ff6600';return'#ff2233';}
@@ -555,11 +555,11 @@ function updateClock(){const n=new Date();document.getElementById('clk').textCon
 
 // ── TICKERS (updated by scorer) ─────────────────────────────────
 const TICKERS = [
-  "Houthi_Saudi_Tests_Security",
-  "IDF_Gaza_Ops_Continue",
-  "Iran_Denies_Kuwait_Strike",
-  "Pakistan_Deploys_Saudi_Defense",
-  "Netanyahu_Unity_Pressure",
+  "Houthi_Saudi_attacks_sustained",
+  "IDF_Gaza_operations_ongoing",
+  "Pakistan_Saudi_military_pact",
+  "Iran_denies_Kuwait_strike",
+  "Trump_policy_unclear_messaging",
 ];
 
 function buildMarquee(){
@@ -2200,6 +2200,7 @@ setInterval(updateTemp, 1800);
 
 
 
-<script>var SENSOR_DATA_VAR = {"temperatura": 72.5, "trend": "rising", "last_update": "2026-11-29 15:02:00", "nuclear_risk": 3.2, "hormuz": "partial", "us_forces": "CENTCOM operations ongoing; air defense reinforcement to Saudi Arabia; carrier presence maintained", "oil_impact": "Elevated volatility; Strait concerns limit flows; +$8-12/bbl above baseline from regional disruption", "diplomacy": "Netanyahu unity govt talks signal internal Israeli pressure; Egypt mediation limited; no US-Iran direct talks", "tickers": ["Houthi_Saudi_Tests_Security", "IDF_Gaza_Ops_Continue", "Iran_Denies_Kuwait_Strike", "Pakistan_Deploys_Saudi_Defense", "Netanyahu_Unity_Pressure"]};</script>
+
+<script>var SENSOR_DATA_VAR = {"temperatura": 72.5, "trend": "rising", "last_update": "2026-11-29 22:27:30", "nuclear_risk": 3.5, "hormuz": "partial", "us_forces": "CENTCOM positioned; naval assets in Gulf; air defense integrated with Saudi/Israeli systems", "oil_impact": "Elevated volatility; Houthi attacks threaten regional infrastructure; Hormuz partial closure risk pushes prices 8-12% above baseline", "diplomacy": "Minimal active channels; Netanyahu-Eisenkot talks failed; no Iran-US direct dialogue; Saudi Arabia managing security without unified regional response", "tickers": ["Houthi_Saudi_attacks_sustained", "IDF_Gaza_operations_ongoing", "Pakistan_Saudi_military_pact", "Iran_denies_Kuwait_strike", "Trump_policy_unclear_messaging"]};</script>
 </body>
 </html>
