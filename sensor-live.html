@@ -166,7 +166,7 @@ svg#circuit{width:100%;height:auto;display:block;cursor:crosshair;}
   <div class="hdr-right">
     <span class="clock" id="clk"></span>
     <div class="live-dot"></div>
-    <span class="live-txt" id="live-txt">LIVE · DAY 292 · TIME 01:53</span>
+    <span class="live-txt" id="live-txt">LIVE · DAY 292 · TIME 13:10</span>
   </div>
 </div>
 <div class="ticker-grid">
@@ -495,7 +495,7 @@ let activeComp=null;
 function selectComp(id){const d=COMPS[id];if(!d)return;document.getElementById('tp-title').textContent=d.title;document.getElementById('tp-body').textContent=d.comp;document.getElementById('tp-actor').textContent='▸ '+d.actor;document.getElementById('tp-status').textContent=d.status;document.getElementById('tooltip').classList.add('vis');document.querySelectorAll('.comp-item').forEach(el=>el.classList.remove('selected'));const li=document.getElementById('li-'+id);if(li)li.classList.add('selected');activeComp=id;}
 function closeTooltip(){document.getElementById('tooltip').classList.remove('vis');document.querySelectorAll('.comp-item').forEach(el=>el.classList.remove('selected'));activeComp=null;}
 
-const history = [62.5, 68.5, 72.5, 72.5, 72.5, 72.5, 72.5, 67.5, 62.5, 72.5, 67.5, 72.5, 72.5, 72.5, 67.5, 67.5, 67.5, 67.5, 72.5, 72.5, 68.5, 62.5, 62.5, 67.5, 62.5, 72.5, 62.5, 72.5, 72.5, 68.5, 67.5, 67.5, 68.5, 72.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 72.5, 62.5, 62.5, 42.5, 62.5];
+const history = [68.5, 72.5, 72.5, 72.5, 72.5, 72.5, 67.5, 62.5, 72.5, 67.5, 72.5, 72.5, 72.5, 67.5, 67.5, 67.5, 67.5, 72.5, 72.5, 68.5, 62.5, 62.5, 67.5, 62.5, 72.5, 62.5, 72.5, 72.5, 68.5, 67.5, 67.5, 68.5, 72.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 72.5, 62.5, 62.5, 42.5, 62.5, 62.5];
 let currentTemp = 62.5;
 
 function tempColor(t){if(t<50)return'#00ff88';if(t<70)return'#88cc00';if(t<85)return'#ffaa00';if(t<100)return'#ff6600';return'#ff2233';}
@@ -555,11 +555,11 @@ function updateClock(){const n=new Date();document.getElementById('clk').textCon
 
 // ── TICKERS (updated by scorer) ─────────────────────────────────
 const TICKERS = [
-  "Israel_new_cabinet_inquiry_Oct7",
-  "Trump_Florida_Netanyahu_meeting",
-  "EU_Israel_relations_restoration",
-  "Gaza_humanitarian_crisis_ongoing",
-  "Oman_Iran_deportation_logistics",
+  "Israeli cabinet inquiry into Oct 7 suggests accountability focus",
+  "Trump Florida summit signals renewed US-Israel coordination",
+  "Lebanese Hezbollah disarmament pledge faces implementation challenges",
+  "New Israeli FM acknowledges Gaza humanitarian crisis",
+  "Domestic Israeli protests over Arab treatment indicate internal stability concerns",
 ];
 
 function buildMarquee(){
@@ -2229,6 +2229,7 @@ setInterval(updateTemp, 1800);
 
 
 
-<script>var SENSOR_DATA_VAR = {"temperatura": 62.5, "trend": "falling", "last_update": "2026-12-16 01:53:37", "nuclear_risk": 3, "hormuz": "partial", "us_forces": "CENTCOM maintains elevated readiness; naval presence sustained in Persian Gulf; no major new deployments reported.", "oil_impact": "Slight stabilization expected; partial Strait closure risk priced at $78-82/barrel WTI; diplomatic signals reduce premium.", "diplomacy": "Active: EU-Israel repair track, Trump-Netanyahu meeting scheduled, potential indirect USA-Iran backchannel via Oman (ICE flight suggests negotiations space).", "tickers": ["Israel_new_cabinet_inquiry_Oct7", "Trump_Florida_Netanyahu_meeting", "EU_Israel_relations_restoration", "Gaza_humanitarian_crisis_ongoing", "Oman_Iran_deportation_logistics"]};</script>
+
+<script>var SENSOR_DATA_VAR = {"temperatura": 62.5, "trend": "falling", "last_update": "2026-12-16 13:10:14", "nuclear_risk": 2, "hormuz": "open", "us_forces": "CENTCOM monitoring posture; carrier groups positioned Gulf of Oman; no major escalation reported", "oil_impact": "Stable $78-82/bbl; Strait remains critical but secure; no supply disruptions", "diplomacy": "Active: Trump-Israel bilateral, EU-Israel relations repair, implied US-Iran indirect talks via intermediaries", "tickers": ["Israeli cabinet inquiry into Oct 7 suggests accountability focus", "Trump Florida summit signals renewed US-Israel coordination", "Lebanese Hezbollah disarmament pledge faces implementation challenges", "New Israeli FM acknowledges Gaza humanitarian crisis", "Domestic Israeli protests over Arab treatment indicate internal stability concerns"]};</script>
 </body>
 </html>
