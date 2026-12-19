@@ -166,7 +166,7 @@ svg#circuit{width:100%;height:auto;display:block;cursor:crosshair;}
   <div class="hdr-right">
     <span class="clock" id="clk"></span>
     <div class="live-dot"></div>
-    <span class="live-txt" id="live-txt">LIVE · DAY 295 · TIME 13:50</span>
+    <span class="live-txt" id="live-txt">LIVE · DAY 295 · TIME 18:05</span>
   </div>
 </div>
 <div class="ticker-grid">
@@ -495,7 +495,7 @@ let activeComp=null;
 function selectComp(id){const d=COMPS[id];if(!d)return;document.getElementById('tp-title').textContent=d.title;document.getElementById('tp-body').textContent=d.comp;document.getElementById('tp-actor').textContent='▸ '+d.actor;document.getElementById('tp-status').textContent=d.status;document.getElementById('tooltip').classList.add('vis');document.querySelectorAll('.comp-item').forEach(el=>el.classList.remove('selected'));const li=document.getElementById('li-'+id);if(li)li.classList.add('selected');activeComp=id;}
 function closeTooltip(){document.getElementById('tooltip').classList.remove('vis');document.querySelectorAll('.comp-item').forEach(el=>el.classList.remove('selected'));activeComp=null;}
 
-const history = [72.5, 67.5, 67.5, 67.5, 67.5, 72.5, 72.5, 68.5, 62.5, 62.5, 67.5, 62.5, 72.5, 62.5, 72.5, 72.5, 68.5, 67.5, 67.5, 68.5, 72.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 72.5, 62.5, 62.5, 42.5, 62.5, 62.5, 68.5, 72.5, 62.5, 62.5, 68.5, 68.5, 62.5, 62.5, 62.5, 62.5, 68.5, 72.5];
+const history = [67.5, 67.5, 67.5, 67.5, 72.5, 72.5, 68.5, 62.5, 62.5, 67.5, 62.5, 72.5, 62.5, 72.5, 72.5, 68.5, 67.5, 67.5, 68.5, 72.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 72.5, 62.5, 62.5, 42.5, 62.5, 62.5, 68.5, 72.5, 62.5, 62.5, 68.5, 68.5, 62.5, 62.5, 62.5, 62.5, 68.5, 72.5, 72.5];
 let currentTemp = 72.5;
 
 function tempColor(t){if(t<50)return'#00ff88';if(t<70)return'#88cc00';if(t<85)return'#ffaa00';if(t<100)return'#ff6600';return'#ff2233';}
@@ -555,11 +555,11 @@ function updateClock(){const n=new Date();document.getElementById('clk').textCon
 
 // ── TICKERS (updated by scorer) ─────────────────────────────────
 const TICKERS = [
-  "UN-peacekeepers-Lebanon-withdrawal",
-  "Israel-settler-expansion-Gaza",
-  "USA-arms-package-7-billion",
-  "Hezbollah-Israeli-clashes-ongoing",
-  "Hormuz-tanker-incident-Djibouti",
+  "UN peacekeepers killed by Israeli artillery in southern Syria",
+  "Trump Administration bypasses Congress for $7B Israel arms package",
+  "Board of Peace and Cairo sign Gaza police force training deal",
+  "Nightly clashes test Hezbollah command structure in Lebanon",
+  "Saudi-linked tanker fire off Djibouti affects shipping confidence",
 ];
 
 function buildMarquee(){
@@ -2242,6 +2242,7 @@ setInterval(updateTemp, 1800);
 
 
 
-<script>var SENSOR_DATA_VAR = {"temperatura": 72.5, "trend": "rising", "last_update": "2026-12-19 13:50:35", "nuclear_risk": 3, "hormuz": "open", "us_forces": "CENTCOM operations active; $7B arms provision signals sustained commitment; naval presence maintained in Persian Gulf", "oil_impact": "Moderate upward pressure; Strait of Hormuz remains open but tanker incidents (Saudi-linked fire) increase insurance costs; supply disruption risk elevated but not acute", "diplomacy": "Cairo-led Gaza police training initiative; UN mediation ongoing; Trump administration arms transfers suggest preference for military solutions over negotiation", "tickers": ["UN-peacekeepers-Lebanon-withdrawal", "Israel-settler-expansion-Gaza", "USA-arms-package-7-billion", "Hezbollah-Israeli-clashes-ongoing", "Hormuz-tanker-incident-Djibouti"]};</script>
+
+<script>var SENSOR_DATA_VAR = {"temperatura": 72.5, "trend": "rising", "last_update": "2026-12-19 18:05:12", "nuclear_risk": 3, "hormuz": "open", "us_forces": "CENTCOM reinforced; carrier groups positioned; F-15s/F-16s active; $7B new arms authorization signals sustained commitment without congressional restraint", "oil_impact": "Moderate volatility expected; Hormuz open + Saudi tanker incident = 2-3% premium; insurance costs elevated; no production disruption yet", "diplomacy": "Egypt-Gaza police training (hopeful signal); UN Lebanon withdrawal phased; direct US-Iran backchannel inactive; Trump unpredictable rhetoric", "tickers": ["UN peacekeepers killed by Israeli artillery in southern Syria", "Trump Administration bypasses Congress for $7B Israel arms package", "Board of Peace and Cairo sign Gaza police force training deal", "Nightly clashes test Hezbollah command structure in Lebanon", "Saudi-linked tanker fire off Djibouti affects shipping confidence"]};</script>
 </body>
 </html>
