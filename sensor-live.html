@@ -166,7 +166,7 @@ svg#circuit{width:100%;height:auto;display:block;cursor:crosshair;}
   <div class="hdr-right">
     <span class="clock" id="clk"></span>
     <div class="live-dot"></div>
-    <span class="live-txt" id="live-txt">LIVE · DAY 297 · TIME 20:47</span>
+    <span class="live-txt" id="live-txt">LIVE · DAY 298 · TIME 02:59</span>
   </div>
 </div>
 <div class="ticker-grid">
@@ -495,7 +495,7 @@ let activeComp=null;
 function selectComp(id){const d=COMPS[id];if(!d)return;document.getElementById('tp-title').textContent=d.title;document.getElementById('tp-body').textContent=d.comp;document.getElementById('tp-actor').textContent='▸ '+d.actor;document.getElementById('tp-status').textContent=d.status;document.getElementById('tooltip').classList.add('vis');document.querySelectorAll('.comp-item').forEach(el=>el.classList.remove('selected'));const li=document.getElementById('li-'+id);if(li)li.classList.add('selected');activeComp=id;}
 function closeTooltip(){document.getElementById('tooltip').classList.remove('vis');document.querySelectorAll('.comp-item').forEach(el=>el.classList.remove('selected'));activeComp=null;}
 
-const history = [67.5, 62.5, 72.5, 62.5, 72.5, 72.5, 68.5, 67.5, 67.5, 68.5, 72.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 72.5, 62.5, 62.5, 42.5, 62.5, 62.5, 68.5, 72.5, 62.5, 62.5, 68.5, 68.5, 62.5, 62.5, 62.5, 62.5, 68.5, 72.5, 72.5, 67.5, 72.5, 67.5, 68.5, 67.5, 67.5, 62.5, 67.5, 62.5];
+const history = [62.5, 72.5, 62.5, 72.5, 72.5, 68.5, 67.5, 67.5, 68.5, 72.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 72.5, 62.5, 62.5, 42.5, 62.5, 62.5, 68.5, 72.5, 62.5, 62.5, 68.5, 68.5, 62.5, 62.5, 62.5, 62.5, 68.5, 72.5, 72.5, 67.5, 72.5, 67.5, 68.5, 67.5, 67.5, 62.5, 67.5, 62.5, 62.5];
 let currentTemp = 62.5;
 
 function tempColor(t){if(t<50)return'#00ff88';if(t<70)return'#88cc00';if(t<85)return'#ffaa00';if(t<100)return'#ff6600';return'#ff2233';}
@@ -555,11 +555,11 @@ function updateClock(){const n=new Date();document.getElementById('clk').textCon
 
 // ── TICKERS (updated by scorer) ─────────────────────────────────
 const TICKERS = [
-  "Israeli Gaza strikes continue; civilian casualties reported",
-  "Hormuz shipping attacks reach weekly record; insurance premiums spike",
-  "Hezbollah mass protest in Beirut signals sustained mobilization",
-  "Beirut port blast: new arrest warrants issued; political instability",
-  "Defense Minister deadline pressures Trump negotiation framework",
+  "Israeli Gaza strikes ongoing, civilian casualties cited",
+  "Hormuz shipping attacks reach new weekly records",
+  "Hezbollah stages tens of thousands in Beirut protest",
+  "Trump Board of Peace demands Hamas disarm within 90 days",
+  "Strait remains partially navigable; insurance premiums rising",
 ];
 
 function buildMarquee(){
@@ -2252,6 +2252,7 @@ setInterval(updateTemp, 1800);
 
 
 
-<script>var SENSOR_DATA_VAR = {"temperatura": 62.5, "trend": "stable", "last_update": "2026-12-21 20:47:10", "nuclear_risk": 3, "hormuz": "partial", "us_forces": "CENTCOM operations active; naval presence maintained; Trump negotiation framework ongoing", "oil_impact": "Elevated volatility; Hormuz shipping attacks cap price ceiling; strategic reserves management anticipated", "diplomacy": "Trump Board of Peace negotiations with 90-day deadline; indirect talks via intermediaries", "tickers": ["Israeli Gaza strikes continue; civilian casualties reported", "Hormuz shipping attacks reach weekly record; insurance premiums spike", "Hezbollah mass protest in Beirut signals sustained mobilization", "Beirut port blast: new arrest warrants issued; political instability", "Defense Minister deadline pressures Trump negotiation framework"]};</script>
+
+<script>var SENSOR_DATA_VAR = {"temperatura": 62.5, "trend": "stable", "last_update": "2026-12-22 02:59:55", "nuclear_risk": 3, "hormuz": "partial", "us_forces": "CENTCOM elevated readiness; carrier task force positioned; no major deployments reported", "oil_impact": "Moderate pressure; Hormuz weekly attacks spike but no closure; expect $5-8/barrel volatility", "diplomacy": "Trump Board of Peace negotiating; Eisenkot meetings active; 90-day disarmament window opens", "tickers": ["Israeli Gaza strikes ongoing, civilian casualties cited", "Hormuz shipping attacks reach new weekly records", "Hezbollah stages tens of thousands in Beirut protest", "Trump Board of Peace demands Hamas disarm within 90 days", "Strait remains partially navigable; insurance premiums rising"]};</script>
 </body>
 </html>
