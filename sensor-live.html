@@ -166,7 +166,7 @@ svg#circuit{width:100%;height:auto;display:block;cursor:crosshair;}
   <div class="hdr-right">
     <span class="clock" id="clk"></span>
     <div class="live-dot"></div>
-    <span class="live-txt" id="live-txt">LIVE · DAY 299 · TIME 00:08</span>
+    <span class="live-txt" id="live-txt">LIVE · DAY 299 · TIME 08:18</span>
   </div>
 </div>
 <div class="ticker-grid">
@@ -379,7 +379,7 @@ svg#circuit{width:100%;height:auto;display:block;cursor:crosshair;}
 <line x1="695" y1="265" x2="695" y2="38" class="trace-pwr" stroke-width="2"/>
 <line x1="720" y1="355" x2="720" y2="612" class="trace-gnd" stroke-width="2"/>
 <text x="640" y="285" style="font-family:Share Tech Mono;font-size:7px;fill:rgba(0,255,136,0.25)">SSD1306 I2C</text>
-<text x="695" y="322" class="disp-val" style="font-size:22px" id="svg-temp-disp">67.5°C</text>
+<text x="695" y="322" class="disp-val" style="font-size:22px" id="svg-temp-disp">72.5°C</text>
 <text x="695" y="378" class="lc">OLED 0.96" I2C</text>
 <text x="695" y="390" class="lcr">U4 SSD1306</text>
 <text x="695" y="403" class="lca">GLOBAL OUTPUT</text>
@@ -495,8 +495,8 @@ let activeComp=null;
 function selectComp(id){const d=COMPS[id];if(!d)return;document.getElementById('tp-title').textContent=d.title;document.getElementById('tp-body').textContent=d.comp;document.getElementById('tp-actor').textContent='▸ '+d.actor;document.getElementById('tp-status').textContent=d.status;document.getElementById('tooltip').classList.add('vis');document.querySelectorAll('.comp-item').forEach(el=>el.classList.remove('selected'));const li=document.getElementById('li-'+id);if(li)li.classList.add('selected');activeComp=id;}
 function closeTooltip(){document.getElementById('tooltip').classList.remove('vis');document.querySelectorAll('.comp-item').forEach(el=>el.classList.remove('selected'));activeComp=null;}
 
-const history = [72.5, 72.5, 68.5, 67.5, 67.5, 68.5, 72.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 72.5, 62.5, 62.5, 42.5, 62.5, 62.5, 68.5, 72.5, 62.5, 62.5, 68.5, 68.5, 62.5, 62.5, 62.5, 62.5, 68.5, 72.5, 72.5, 67.5, 72.5, 67.5, 68.5, 67.5, 67.5, 62.5, 67.5, 62.5, 62.5, 72.5, 62.5, 67.5];
-let currentTemp = 67.5;
+const history = [72.5, 68.5, 67.5, 67.5, 68.5, 72.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 72.5, 62.5, 62.5, 42.5, 62.5, 62.5, 68.5, 72.5, 62.5, 62.5, 68.5, 68.5, 62.5, 62.5, 62.5, 62.5, 68.5, 72.5, 72.5, 67.5, 72.5, 67.5, 68.5, 67.5, 67.5, 62.5, 67.5, 62.5, 62.5, 72.5, 62.5, 67.5, 72.5];
+let currentTemp = 72.5;
 
 function tempColor(t){if(t<50)return'#00ff88';if(t<70)return'#88cc00';if(t<85)return'#ffaa00';if(t<100)return'#ff6600';return'#ff2233';}
 function barWidth(t){return Math.min(99,(t/150)*100);}
@@ -555,11 +555,11 @@ function updateClock(){const n=new Date();document.getElementById('clk').textCon
 
 // ── TICKERS (updated by scorer) ─────────────────────────────────
 const TICKERS = [
-  "Israeli PM Eisenkot meets Trump - hardline coordination",
-  "Houthi-Yemen strikes continue; 17 killed in recent attack",
-  "Iranian torture escalation reported; generational trauma concerns",
-  "US drones strike Iraq; Iran retaliates with allegations",
-  "Iran national shutdowns (3rd this month) - economic/social strain",
+  "Israeli PM Eisenkot meets Trump on Iran strategy",
+  "Houthis-Yemen tensions spike after deadly strikes",
+  "Iran reports torture/executions amid internal instability",
+  "US chips found in Iranian attack drones",
+  "Iran faces third monthly national power shutdown",
 ];
 
 function buildMarquee(){
@@ -2256,6 +2256,7 @@ setInterval(updateTemp, 1800);
 
 
 
-<script>var SENSOR_DATA_VAR = {"temperatura": 67.5, "trend": "rising", "last_update": "2026-12-23 00:08:42", "nuclear_risk": 4.5, "hormuz": "open", "us_forces": "CENTCOM sustaining forward operations; drone strikes in Iraq ongoing; naval presence maintained; multiple bases targeted", "oil_impact": "Elevated volatility; Hormuz concerns limiting; Iranian sanctions pressuring supply; $80-95/barrel range expected", "diplomacy": "Minimal; Trump-Eisenkot alignment suggests military prioritization over negotiation; Iranian domestic crackdown reduces diplomatic leverage", "tickers": ["Israeli PM Eisenkot meets Trump - hardline coordination", "Houthi-Yemen strikes continue; 17 killed in recent attack", "Iranian torture escalation reported; generational trauma concerns", "US drones strike Iraq; Iran retaliates with allegations", "Iran national shutdowns (3rd this month) - economic/social strain"]};</script>
+
+<script>var SENSOR_DATA_VAR = {"temperatura": 72.5, "trend": "rising", "last_update": "2026-12-23 08:18:40", "nuclear_risk": 5.5, "hormuz": "open", "us_forces": "CENTCOM sustaining operations, defending infrastructure against drone/missile strikes, maintaining naval presence", "oil_impact": "Elevated volatility (Brent ~$78-82/bbl) due to Hormuz uncertainty and strike risks; sanctions compounding Iranian economic collapse", "diplomacy": "Trump-Eisenkot talks; indirect signals via intermediaries; Saudi Arabia potential mediator; Russia/China positioning as observers", "tickers": ["Israeli PM Eisenkot meets Trump on Iran strategy", "Houthis-Yemen tensions spike after deadly strikes", "Iran reports torture/executions amid internal instability", "US chips found in Iranian attack drones", "Iran faces third monthly national power shutdown"]};</script>
 </body>
 </html>
