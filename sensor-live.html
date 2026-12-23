@@ -166,7 +166,7 @@ svg#circuit{width:100%;height:auto;display:block;cursor:crosshair;}
   <div class="hdr-right">
     <span class="clock" id="clk"></span>
     <div class="live-dot"></div>
-    <span class="live-txt" id="live-txt">LIVE · DAY 299 · TIME 17:00</span>
+    <span class="live-txt" id="live-txt">LIVE · DAY 299 · TIME 22:33</span>
   </div>
 </div>
 <div class="ticker-grid">
@@ -495,7 +495,7 @@ let activeComp=null;
 function selectComp(id){const d=COMPS[id];if(!d)return;document.getElementById('tp-title').textContent=d.title;document.getElementById('tp-body').textContent=d.comp;document.getElementById('tp-actor').textContent='▸ '+d.actor;document.getElementById('tp-status').textContent=d.status;document.getElementById('tooltip').classList.add('vis');document.querySelectorAll('.comp-item').forEach(el=>el.classList.remove('selected'));const li=document.getElementById('li-'+id);if(li)li.classList.add('selected');activeComp=id;}
 function closeTooltip(){document.getElementById('tooltip').classList.remove('vis');document.querySelectorAll('.comp-item').forEach(el=>el.classList.remove('selected'));activeComp=null;}
 
-const history = [68.5, 67.5, 67.5, 68.5, 72.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 72.5, 62.5, 62.5, 42.5, 62.5, 62.5, 68.5, 72.5, 62.5, 62.5, 68.5, 68.5, 62.5, 62.5, 62.5, 62.5, 68.5, 72.5, 72.5, 67.5, 72.5, 67.5, 68.5, 67.5, 67.5, 62.5, 67.5, 62.5, 62.5, 72.5, 62.5, 67.5, 72.5, 62.5];
+const history = [67.5, 67.5, 68.5, 72.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 62.5, 72.5, 62.5, 62.5, 42.5, 62.5, 62.5, 68.5, 72.5, 62.5, 62.5, 68.5, 68.5, 62.5, 62.5, 62.5, 62.5, 68.5, 72.5, 72.5, 67.5, 72.5, 67.5, 68.5, 67.5, 67.5, 62.5, 67.5, 62.5, 62.5, 72.5, 62.5, 67.5, 72.5, 62.5, 62.5];
 let currentTemp = 62.5;
 
 function tempColor(t){if(t<50)return'#00ff88';if(t<70)return'#88cc00';if(t<85)return'#ffaa00';if(t<100)return'#ff6600';return'#ff2233';}
@@ -555,11 +555,11 @@ function updateClock(){const n=new Date();document.getElementById('clk').textCon
 
 // ── TICKERS (updated by scorer) ─────────────────────────────────
 const TICKERS = [
-  "Trump halts immediate Iran strikes - de-escalation signal",
-  "Hezbollah disrupts Beirut airport - pressure campaign continues",
-  "Iran tortures political detainees - internal repression intensifies",
-  "US oil blockade effective - Iranian economy strangled",
-  "Houthis-Yemen tensions rise - proxy friction unresolved",
+  "Trump no immediate Iran action",
+  "Hezbollah disrupts Beirut airport",
+  "Houthis-Yemen govt tensions",
+  "US oil blockade effective",
+  "UK protests Iran detention",
 ];
 
 function buildMarquee(){
@@ -2258,6 +2258,7 @@ setInterval(updateTemp, 1800);
 
 
 
-<script>var SENSOR_DATA_VAR = {"temperatura": 62.5, "trend": "falling", "last_update": "2026-12-23 17:00:04", "nuclear_risk": 3, "hormuz": "open", "us_forces": "CENTCOM maintains readiness; reduced offensive posture; naval presence stabilized in Persian Gulf", "oil_impact": "US blockade continues crushing Iranian exports; global prices stable; Saudi spare capacity absorbs supply gaps", "diplomacy": "Minimal direct engagement; Trump suggests possible future diplomacy; UK protesting arbitrary Iranian detentions", "tickers": ["Trump halts immediate Iran strikes - de-escalation signal", "Hezbollah disrupts Beirut airport - pressure campaign continues", "Iran tortures political detainees - internal repression intensifies", "US oil blockade effective - Iranian economy strangled", "Houthis-Yemen tensions rise - proxy friction unresolved"]};</script>
+
+<script>var SENSOR_DATA_VAR = {"temperatura": 62.5, "trend": "falling", "last_update": "2026-12-23 22:33:38", "nuclear_risk": 3, "hormuz": "open", "us_forces": "CENTCOM maintains presence; naval assets in Persian Gulf; no escalation orders reported", "oil_impact": "US blockade crushes Iranian exports; global markets stable; potential +5-8% if Hormuz disrupted", "diplomacy": "Minimal direct talks; UK protests Iran detention; Trump-Eisenkot consultation suggests strategic pause", "tickers": ["Trump no immediate Iran action", "Hezbollah disrupts Beirut airport", "Houthis-Yemen govt tensions", "US oil blockade effective", "UK protests Iran detention"]};</script>
 </body>
 </html>
