@@ -166,7 +166,7 @@ svg#circuit{width:100%;height:auto;display:block;cursor:crosshair;}
   <div class="hdr-right">
     <span class="clock" id="clk"></span>
     <div class="live-dot"></div>
-    <span class="live-txt" id="live-txt">LIVE · DAY 308 · TIME 09:17</span>
+    <span class="live-txt" id="live-txt">LIVE · DAY 308 · TIME 17:55</span>
   </div>
 </div>
 <div class="ticker-grid">
@@ -495,7 +495,7 @@ let activeComp=null;
 function selectComp(id){const d=COMPS[id];if(!d)return;document.getElementById('tp-title').textContent=d.title;document.getElementById('tp-body').textContent=d.comp;document.getElementById('tp-actor').textContent='▸ '+d.actor;document.getElementById('tp-status').textContent=d.status;document.getElementById('tooltip').classList.add('vis');document.querySelectorAll('.comp-item').forEach(el=>el.classList.remove('selected'));const li=document.getElementById('li-'+id);if(li)li.classList.add('selected');activeComp=id;}
 function closeTooltip(){document.getElementById('tooltip').classList.remove('vis');document.querySelectorAll('.comp-item').forEach(el=>el.classList.remove('selected'));activeComp=null;}
 
-const history = [72.5, 72.5, 67.5, 72.5, 67.5, 68.5, 67.5, 67.5, 62.5, 67.5, 62.5, 62.5, 72.5, 62.5, 67.5, 72.5, 62.5, 62.5, 62.5, 62.5, 62.5, 68.5, 62.5, 62.5, 62.5, 62.5, 42.5, 42.5, 52.5, 72.5, 72.5, 72.5, 67.5, 67.5, 68.5, 62.5, 62.5, 62.5, 67.5, 67.5, 67.5, 68.5, 67.5, 72.5, 76.5, 72.5, 72.5, 72.5];
+const history = [72.5, 67.5, 72.5, 67.5, 68.5, 67.5, 67.5, 62.5, 67.5, 62.5, 62.5, 72.5, 62.5, 67.5, 72.5, 62.5, 62.5, 62.5, 62.5, 62.5, 68.5, 62.5, 62.5, 62.5, 62.5, 42.5, 42.5, 52.5, 72.5, 72.5, 72.5, 67.5, 67.5, 68.5, 62.5, 62.5, 62.5, 67.5, 67.5, 67.5, 68.5, 67.5, 72.5, 76.5, 72.5, 72.5, 72.5, 72.5];
 let currentTemp = 72.5;
 
 function tempColor(t){if(t<50)return'#00ff88';if(t<70)return'#88cc00';if(t<85)return'#ffaa00';if(t<100)return'#ff6600';return'#ff2233';}
@@ -555,11 +555,11 @@ function updateClock(){const n=new Date();document.getElementById('clk').textCon
 
 // ── TICKERS (updated by scorer) ─────────────────────────────────
 const TICKERS = [
-  "Iran warns 'locked and loaded' amid Trump strike threats",
-  "Hezbollah commander killed in Israeli strike; funeral held",
-  "Britons detained in Iran appeal for international help",
-  "Turkey shelters Hamas chief amid Israeli assassination concerns",
-  "UAE terrorism charges filed against Flydubai co-pilot hijacker",
+  "Israeli_strikes_Gaza_18_killed",
+  "Iran_locked_loaded_warning",
+  "Trump_major_US_strikes_considered",
+  "Hezbollah_commander_killed_funeral",
+  "Hamas_chief_Turkey_protection",
 ];
 
 function buildMarquee(){
@@ -2289,6 +2289,7 @@ setInterval(updateTemp, 1800);
 
 
 
-<script>var SENSOR_DATA_VAR = {"temperatura": 72.5, "trend": "rising", "last_update": "2027-01-01 09:17:36", "nuclear_risk": 6.2, "hormuz": "open", "us_forces": "CENTCOM elevated readiness; naval assets positioned; potential strike planning underway", "oil_impact": "Elevated volatility; Brent crude 15-20% premium due to Hormuz closure risk; strategic reserves on standby", "diplomacy": "Minimal direct US-Iran engagement; indirect via Switzerland/Oman; UN ineffective; no ceasefire framework", "tickers": ["Iran warns 'locked and loaded' amid Trump strike threats", "Hezbollah commander killed in Israeli strike; funeral held", "Britons detained in Iran appeal for international help", "Turkey shelters Hamas chief amid Israeli assassination concerns", "UAE terrorism charges filed against Flydubai co-pilot hijacker"]};</script>
+
+<script>var SENSOR_DATA_VAR = {"temperatura": 72.5, "trend": "rising", "last_update": "2027-01-01 17:55:41", "nuclear_risk": 4, "hormuz": "open", "us_forces": "CENTCOM positioned for potential major operations; enhanced carrier presence; readiness elevated under Trump strategic signals", "oil_impact": "Elevated volatility $85-95/bbl range; Hormuz transit concerns; Iranian export disruption risk increasing", "diplomacy": "Minimal active diplomacy; Trump administration prioritizing military options; no substantive negotiations reported", "tickers": ["Israeli_strikes_Gaza_18_killed", "Iran_locked_loaded_warning", "Trump_major_US_strikes_considered", "Hezbollah_commander_killed_funeral", "Hamas_chief_Turkey_protection"]};</script>
 </body>
 </html>
